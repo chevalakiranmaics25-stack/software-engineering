@@ -1,0 +1,47 @@
+SYNOPSIS
+Title
+Online Quiz System
+Introduction
+Online Quiz System is a simple web application that helps educational institutions conduct quizzes online. Teachers can create quizzes and students can attend them from anywhere. The system automatically evaluates answers and displays results instantly, reducing manual work and saving time.
+Problem Statement
+Traditional paper-based quizzes consume time for preparation, conducting, and evaluation. There is a need for a simple system that allows online quiz creation, automatic evaluation, and instant result generation.
+Objectives
+• Conduct quizzes online.
+• Reduce manual evaluation.
+• Display instant results.
+• Store quiz scores.
+• Provide an easy interface for students and teachers.
+Scope
+The project is intended for schools, colleges, and training institutes. It covers user registration, login, quiz management, quiz participation, and result generation. It does not include online classes or video conferencing.
+Proposed Solution / Methodology
+Admin logs in and creates quizzes with questions. Students register, log in, attempt quizzes, and submit answers. The system compares answers with stored correct answers, calculates scores automatically, stores the results in the database, and displays them immediately.
+Features / Modules
+• User Registration
+• User Login
+• Admin Dashboard
+• Quiz Management
+• Question Management
+• Attempt Quiz
+• Result Generation
+• Score History
+• Logout
+Technology Stack
+Programming Language: Java/Python
+Frontend: HTML, CSS, JavaScript
+Backend: Java Servlet or Python Flask
+Database: MySQL
+Tools: VS Code, XAMPP
+System Requirements
+Hardware: Intel i3+, 4GB RAM, 20GB Storage
+Software: Windows 10/11, VS Code, MySQL, Chrome
+Expected Outcomes
+A simple and reliable online quiz platform that saves time, automatically evaluates quizzes, stores results, and improves the quiz process.
+Future Scope
+• Timer-based quizzes
+• Negative marking
+• Certificates
+• Leaderboard
+• Email notifications
+• Mobile application
+Conclusion
+The Online Quiz System is an efficient solution for conducting quizzes digitally. It reduces paperwork, minimizes manual effort, provides instant evaluation, and improves the overall learning experience.
